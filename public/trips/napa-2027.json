@@ -10,6 +10,18 @@
   "timezone": "America/Los_Angeles",
   "events": [
     {
+      "id": "flight-ord-sfo-m0xyz0",
+      "type": "flight",
+      "airline": "United Airlines",
+      "flightNumber": "UA 1116",
+      "departureAirport": "ORD",
+      "arrivalAirport": "SFO",
+      "departureDatetime": "2027-05-27T07:45:00",
+      "arrivalDatetime": "2027-05-27T10:43:00",
+      "confirmationNumber": "M0XYZ0",
+      "notes": "United First (P) · Daniel seat 2E · Ashley seat 2F · Airbus A321 · Nonstop · 4h 58m"
+    },
+    {
       "id": "hotel-four-seasons-napa-valley-5798sh017522",
       "type": "hotel",
       "name": "Four Seasons Napa Valley",
@@ -58,6 +70,18 @@
       "coordinates": { "lat": 38.2975, "lng": -122.2869 },
       "confirmationNumber": null,
       "notes": "Tickets not yet confirmed · Festival dates are Memorial Day weekend (Fri–Sun); verify once lineup/schedule is announced"
+    },
+    {
+      "id": "flight-sfo-ord-m0xyz0",
+      "type": "flight",
+      "airline": "United Airlines",
+      "flightNumber": "UA 1592",
+      "departureAirport": "SFO",
+      "arrivalAirport": "ORD",
+      "departureDatetime": "2027-05-31T13:50:00",
+      "arrivalDatetime": "2027-05-31T20:25:00",
+      "confirmationNumber": "M0XYZ0",
+      "notes": "United First (Z) · Daniel seat 2E · Ashley seat 2F · Boeing 757-300 · Nonstop · 4h 35m"
     }
   ]
 }
