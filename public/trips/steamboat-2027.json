@@ -44,10 +44,14 @@
       "id": "lodging-airbnb-sc670",
       "type": "hotel",
       "name": "Airbnb — SC670 | Great Mountain Condo | Hot Tub | Ski In",
-      "address": "Steamboat Springs, CO (exact address not in confirmation emails)",
+      "address": "2215 Storm Meadows Drive, Steamboat Springs, CO 80487",
       "checkInDatetime": "2027-01-20T16:00:00",
       "checkOutDatetime": "2027-01-24T10:00:00",
       "confirmationNumber": null,
+      "coordinates": {
+        "lat": 40.4592,
+        "lng": -106.8055
+      },
       "notes": "Entire condo, hosted by Steamboat (host Mike) · 5 adults · Booked by Ian (Ian Adams) on his Airbnb account — Dan's share $927 paid to Ian via Venmo Dec 13, 2026 · Ian plans to stop by the host at 4 PM, then head to the condo · Listing: https://www.airbnb.com/rooms/28281942"
     },
     {
