@@ -30,8 +30,14 @@
       "dropoffLocation": "Eagle County Regional Airport (EGE), 217 Eldon Wilson Rd, Gypsum, CO 81637",
       "pickupDatetime": "2026-12-31T11:30:00",
       "dropoffDatetime": "2027-01-05T23:30:00",
-      "pickupCoordinates": { "lat": 39.6426, "lng": -106.9159 },
-      "dropoffCoordinates": { "lat": 39.6426, "lng": -106.9159 },
+      "pickupCoordinates": {
+        "lat": 39.6426,
+        "lng": -106.9159
+      },
+      "dropoffCoordinates": {
+        "lat": 39.6426,
+        "lng": -106.9159
+      },
       "confirmationNumber": "29496305US6",
       "notes": "Unlimited mileage · Prepaid $1,082.64 (base $811.66 + fees $180.83 + taxes $90.15) · Counter 970-524-7571 · Rental company not named on confirmation (Avis/Budget number format) · Drop-off booked for 11:30 PM but return flight departs 1:05 PM — likely should be 11:30 AM, verify"
     },
@@ -43,8 +49,86 @@
       "checkInDatetime": "2026-12-31T16:00:00",
       "checkOutDatetime": "2027-01-05T11:00:00",
       "confirmationNumber": "55792720",
-      "coordinates": { "lat": 39.6424, "lng": -106.3906 },
+      "coordinates": {
+        "lat": 39.6424,
+        "lng": -106.3906
+      },
       "notes": "2 Bedroom Residence · 5 nights · 2 adults + 2 children (Joshua, Audrey) · Guests: Daniel, Ashley, Joshua, Audrey · Winter Advanced Purchase, non-refundable · Epic Mountain Rewards 20% pass holder discount · $14,820.60 + $3,324.86 taxes/fees = $18,145.46 total, paid in full Oct 25, 2026 (VI 9410) · Package savings $8,539.05 · Lift tickets limited at resort, buy in advance · Spa: 970-754-7754 · Reservations: (877) 725-7213"
+    },
+    {
+      "id": "restaurant-vintage-2109930506",
+      "type": "restaurant",
+      "name": "Vintage",
+      "address": "12 Vail Road, Suite 100, Vail, CO 81657",
+      "date": "2026-12-31",
+      "time": "17:15",
+      "partySize": 4,
+      "confirmationNumber": "2109930506",
+      "coordinates": {
+        "lat": 39.6418,
+        "lng": -106.3782
+      },
+      "notes": "New Year's Eve Dinner — 4-course prix fixe, $125/person (optional $120 wine pairing) · Est. $656.40 incl. 20% gratuity + tax, payment due at restaurant · Cannot be canceled or modified online — call the restaurant · $100/person charge for no-show or cancellation within 72 hours · Phone (970) 479-0175 · Booked via OpenTable"
+    },
+    {
+      "id": "restaurant-vendettas-28235",
+      "type": "restaurant",
+      "name": "Vendettas Restaurant",
+      "address": "291 Bridge St, Vail, CO 81657",
+      "date": "2027-01-01",
+      "time": "17:15",
+      "partySize": 4,
+      "confirmationNumber": "28235",
+      "coordinates": {
+        "lat": 39.6403,
+        "lng": -106.3748
+      },
+      "notes": "Downstairs dining room · 15-minute grace period · 24-hour cancellation policy, $20/person no-show charge · Phone (970) 476-5070 · Booked via OpenTable"
+    },
+    {
+      "id": "restaurant-chasing-rabbits-46624",
+      "type": "restaurant",
+      "name": "The Restaurant at Chasing Rabbits",
+      "address": "141 E Meadow Dr, Vail, CO 81657",
+      "date": "2027-01-02",
+      "time": "17:15",
+      "partySize": 4,
+      "confirmationNumber": "46624",
+      "coordinates": {
+        "lat": 39.6429,
+        "lng": -106.3778
+      },
+      "notes": "Enter through the main entrance in Solaris Plaza, next to the ice rink · Full party must be present to be seated · 15-minute grace period · $50/person for no-show or cancellation less than 1 day ahead · Changed Dec 12 from party of 2 at 5:30 PM · Phone (970) 444-4677 · Booked via OpenTable"
+    },
+    {
+      "id": "restaurant-zuma-vail-2487",
+      "type": "restaurant",
+      "name": "Zuma Vail",
+      "address": "16 Vail Rd, Vail, CO 81657",
+      "date": "2027-01-03",
+      "time": "17:30",
+      "partySize": 4,
+      "confirmationNumber": "2487",
+      "coordinates": {
+        "lat": 39.6422,
+        "lng": -106.3786
+      },
+      "notes": "In The Sebastian hotel · Dress code: no baseball caps, flip-flops/sandals, activewear or sweats · Table held 2 hours · 15-minute grace period · Valet via The Sebastian, $32 for up to 2 hours (validate at Zuma reception) · Phone (970) 445-4500 · Booked via OpenTable"
+    },
+    {
+      "id": "restaurant-swiss-chalet-2109908863",
+      "type": "restaurant",
+      "name": "Swiss Chalet",
+      "address": "20 Vail Road, Vail, CO 81657",
+      "date": "2027-01-04",
+      "time": "17:30",
+      "partySize": 4,
+      "confirmationNumber": "2109908863",
+      "coordinates": {
+        "lat": 39.6414,
+        "lng": -106.3774
+      },
+      "notes": "At the Sonnenalp · Table held 1 hr 45 min · 10-minute grace period · Changes online up to 48 hours before; $50/person for no-show or late cancellation · Concierge 970-479-5429 · Phone (970) 479-5462 ext. 5523 · Booked via OpenTable"
     },
     {
       "id": "flight-ege-ord-fby4lf",

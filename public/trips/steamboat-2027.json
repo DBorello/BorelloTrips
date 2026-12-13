@@ -21,6 +21,36 @@
       "notes": "First class · Daniel only · Nonstop to Yampa Valley Airport · Booking ID 1039038462 · 2 checked bags included"
     },
     {
+      "id": "car-hdn-33299930us6",
+      "type": "car_rental",
+      "company": "Avis",
+      "carType": "Ford Expedition Max or similar (automatic)",
+      "pickupLocation": "Yampa Valley Regional Airport (HDN), 905 Wings Way, Hayden, CO 81639",
+      "dropoffLocation": "Yampa Valley Regional Airport (HDN), 905 Wings Way, Hayden, CO 81639",
+      "pickupDatetime": "2027-01-20T12:00:00",
+      "dropoffDatetime": "2027-01-24T12:00:00",
+      "pickupCoordinates": {
+        "lat": 40.4812,
+        "lng": -107.2178
+      },
+      "dropoffCoordinates": {
+        "lat": 40.4812,
+        "lng": -107.2178
+      },
+      "confirmationNumber": "33299930US6",
+      "notes": "Unlimited mileage · Estimated $1,270.35 (base $959.96 + fees $153.29 + taxes $157.10), pay at counter · Counter (970) 276-4377, open 9:00 AM–3:00 PM and 7:00–8:45 PM · Return is 12:00 PM for a 12:45 PM flight — tight, consider returning earlier"
+    },
+    {
+      "id": "lodging-airbnb-sc670",
+      "type": "hotel",
+      "name": "Airbnb — SC670 | Great Mountain Condo | Hot Tub | Ski In",
+      "address": "Steamboat Springs, CO (exact address not in confirmation emails)",
+      "checkInDatetime": "2027-01-20T16:00:00",
+      "checkOutDatetime": "2027-01-24T10:00:00",
+      "confirmationNumber": null,
+      "notes": "Entire condo, hosted by Steamboat (host Mike) · 5 adults · Booked by Ian (Ian Adams) on his Airbnb account — Dan's share $927 paid to Ian via Venmo Dec 13, 2026 · Ian plans to stop by the host at 4 PM, then head to the condo · Listing: https://www.airbnb.com/rooms/28281942"
+    },
+    {
       "id": "flight-hdn-ord-ijsegv",
       "type": "flight",
       "airline": "United Airlines",
