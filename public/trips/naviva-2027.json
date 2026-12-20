@@ -22,17 +22,6 @@
       "notes": "United Business (P) · Daniel and Ashley · Nonstop · 4h 40m · Seats not yet assigned · Booked through Bank of America Travel"
     },
     {
-      "id": "hotel-naviva-punta-mita",
-      "type": "hotel",
-      "name": "Naviva, A Four Seasons Resort",
-      "address": "Lote H-2 Carretera Federal 200, Km 19.5, Punta de Mita, Nayarit 63734, Mexico",
-      "checkInDatetime": "2027-04-25T15:00:00",
-      "checkOutDatetime": "2027-05-01T12:00:00",
-      "confirmationNumber": null,
-      "coordinates": { "lat": 20.773, "lng": -105.512 },
-      "notes": "Booked through travel advisor Sarah Lee (travel@sarahwlee.com) · Confirmation pending · Originally booked Apr 25 to May 2; asked Sarah Lee's team on Dec 20, 2026 to change to Apr 25 to May 1 · Adults only, all inclusive · Transfer from PVR not yet arranged · Hotel +52 329 291 6100"
-    },
-    {
       "id": "flight-pvr-ord-hlmsm0",
       "type": "flight",
       "airline": "United Airlines",
