@@ -100,6 +100,15 @@
       "endDate": "2027-01-24"
     },
     {
+      "id": "naviva-2027",
+      "title": "Naviva 2027",
+      "description": "Dan and Ashley at Naviva, A Four Seasons Resort, in Punta Mita, Mexico.",
+      "destination": "Punta Mita, Mexico",
+      "coverImage": "https://images.unsplash.com/photo-1512813195386-6cf811ad3542?w=800",
+      "startDate": "2027-04-25",
+      "endDate": "2027-05-01"
+    },
+    {
       "id": "napa-2027",
       "title": "Napa 2027",
       "description": "BottleRock Napa Valley — three days of music and wine country, staying at Four Seasons Napa Valley.",
