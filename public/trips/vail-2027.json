@@ -71,6 +71,42 @@
       "notes": "New Year's Eve Dinner — 4-course prix fixe, $125/person (optional $120 wine pairing) · Est. $656.40 incl. 20% gratuity + tax, payment due at restaurant · Cannot be canceled or modified online — call the restaurant · $100/person charge for no-show or cancellation within 72 hours · Phone (970) 479-0175 · Booked via OpenTable"
     },
     {
+      "id": "activity-ski-audrey-25512111-d1",
+      "type": "activity",
+      "name": "Ski Lesson — Audrey (Day 1 of 2)",
+      "description": "2 Day Child (Ages 7-15) First Time/Beginner Group Ski Lesson, full day",
+      "address": "Lionshead, Vail, CO 81657",
+      "date": "2027-01-01",
+      "startTime": "09:30",
+      "durationMinutes": 360,
+      "confirmationNumber": "25512111",
+      "notes": "Start time from checkout; end time is an estimate, verify"
+    },
+    {
+      "id": "activity-ski-joshua-25512111",
+      "type": "activity",
+      "name": "Ski Lesson — Joshua",
+      "description": "1 Day Child (Ages 7-15) Intermediate/Advanced Group Ski Lesson, full day",
+      "address": "Lionshead, Vail, CO 81657",
+      "date": "2027-01-01",
+      "startTime": "09:30",
+      "durationMinutes": 360,
+      "confirmationNumber": "25512111",
+      "notes": "Start time from checkout; end time is an estimate, verify"
+    },
+    {
+      "id": "activity-ski-ashley-25512114",
+      "type": "activity",
+      "name": "Ski Lesson — Ashley",
+      "description": "1 Day Adult Intermediate Group Ski Lesson, full day",
+      "address": "Lionshead, Vail, CO 81657",
+      "date": "2027-01-01",
+      "startTime": "10:00",
+      "durationMinutes": 330,
+      "confirmationNumber": "25512114",
+      "notes": "Start time from checkout; end time is an estimate, verify"
+    },
+    {
       "id": "restaurant-vendettas-28235",
       "type": "restaurant",
       "name": "Vendettas Restaurant",
@@ -86,6 +122,18 @@
       "notes": "Downstairs dining room · 15-minute grace period · 24-hour cancellation policy, $20/person no-show charge · Phone (970) 476-5070 · Booked via OpenTable"
     },
     {
+      "id": "activity-ski-audrey-25512111-d2",
+      "type": "activity",
+      "name": "Ski Lesson — Audrey (Day 2 of 2)",
+      "description": "2 Day Child (Ages 7-15) First Time/Beginner Group Ski Lesson, full day",
+      "address": "Lionshead, Vail, CO 81657",
+      "date": "2027-01-02",
+      "startTime": "09:30",
+      "durationMinutes": 360,
+      "confirmationNumber": "25512111",
+      "notes": "Confirmation lists only the Jan 1 start; day 2 assumed to be Jan 2 at the same time · Start time from checkout; end time is an estimate, verify"
+    },
+    {
       "id": "restaurant-chasing-rabbits-46624",
       "type": "restaurant",
       "name": "The Restaurant at Chasing Rabbits",
@@ -99,6 +147,18 @@
         "lng": -106.3778
       },
       "notes": "Enter through the main entrance in Solaris Plaza, next to the ice rink · Full party must be present to be seated · 15-minute grace period · $50/person for no-show or cancellation less than 1 day ahead · Changed Dec 12 from party of 2 at 5:30 PM · Phone (970) 444-4677 · Booked via OpenTable"
+    },
+    {
+      "id": "activity-ski-joshua-25512113",
+      "type": "activity",
+      "name": "Ski Lesson — Joshua",
+      "description": "1 Day Child (Ages 7-15) Intermediate/Advanced Group Ski Lesson, full day",
+      "address": "Lionshead, Vail, CO 81657",
+      "date": "2027-01-03",
+      "startTime": "09:30",
+      "durationMinutes": 360,
+      "confirmationNumber": "25512113",
+      "notes": "Start time from checkout; end time is an estimate, verify"
     },
     {
       "id": "restaurant-zuma-vail-2487",
